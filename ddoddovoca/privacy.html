@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>또또보카 개인정보처리방침</title>
+<style>
+  body { font-family: -apple-system, "Noto Sans KR", "Malgun Gothic", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.75; color: #343F43; }
+  h1 { font-size: 24px; margin-bottom: 6px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .meta { color: #64748b; font-size: 14px; }
+  a { color: #c2410c; }
+</style>
+</head>
+<body>
+<h1>또또보카 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 31일 · 운영: 또또컴퍼니 · 앱 패키지: com.ddoddo.voca</p>
+
+<p>또또컴퍼니(이하 "운영자")는 「개인정보 보호법」 및 관련 법령을 준수하며, 또또보카(이하 "앱") 이용자의 정보를 투명하게 처리합니다.</p>
+
+<h2>1. 기기에 저장되는 정보 (외부 서버 미전송)</h2>
+<ul>
+  <li>사용자가 직접 만든 단어장, 구글 시트에서 가져온 단어·뜻·예문, 학습 기록, 별표, 설정, 스킨 선택은 사용자의 기기 안에 저장되며 운영자 서버로 전송하지 않습니다.</li>
+  <li>앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 기기 내 학습 자료도 함께 삭제됩니다.</li>
+</ul>
+
+<h2>2. 외부 서비스 및 선택적 기능에서 처리되는 정보</h2>
+<ul>
+  <li><strong>광고 게재 (Google AdMob)</strong>: 무료·베이직 이용자에게 배너 및 보상형 광고를 제공하기 위해 Google AdMob SDK가 광고 ID, 기기 정보, 대략적인 위치·IP, 광고 상호작용 정보를 수집·처리할 수 있습니다.</li>
+  <li><strong>구독 결제 (Google Play Billing)</strong>: 유료 이용권(베이직·프리미엄) 결제, 갱신, 복원 확인을 위해 Google Play가 결제 내역 및 구독 상태를 처리합니다. 운영자는 카드번호·계좌정보를 수집하지 않습니다.</li>
+  <li><strong>구글 시트 연결 (선택)</strong>: 사용자가 직접 구글 시트 연동을 실행할 때만 Google OAuth/웹 세션을 통해 사용자가 지정한 스프레드시트 데이터를 기기로 불러오며, 운영자 서버를 거치지 않습니다.</li>
+  <li><strong>친구 랭킹 및 응원 (선택 참여 · Opt-in)</strong>: 사용자가 친구 화면에서 직접 참여에 동의한 경우에만 기기에서 생성된 익명 식별 토큰의 단방향 해시(SHA-256), 사용자가 입력한 닉네임(1-20자), 6자리 친구 코드, 레벨, 주간/누적 XP, 연속 학습일, 응원 기록이 운영자 친구 서버(Cloudflare Workers · D1)에 저장됩니다. 주소록, 전화번호, 이메일 원문, 단어장 내용은 수집하지 않습니다.</li>
+  <li><strong>원격 단어장 상점 (선택)</strong>: 상점 목록 및 무료 단어장 파일을 내려받기 위해 정적 배포 서버(GitHub Pages)에 접속할 수 있으며, 별도 개인 식별 정보를 전송하지 않습니다.</li>
+</ul>
+
+<h2>3. 권한 안내</h2>
+<ul>
+  <li><strong>마이크(RECORD_AUDIO, 선택)</strong>: 말하기 학습 모드에서 발음 인식(기기 내 Android 음성 인식)에만 사용하며, 음성 녹음 파일을 운영자 서버로 전송하거나 저장하지 않습니다.</li>
+  <li><strong>네트워크·인터넷</strong>: 광고 게재, Google Play 결제 확인, 구글 시트 동기화, 단어장 상점 다운로드, 선택적 친구 랭킹 조회에 사용합니다.</li>
+</ul>
+
+<h2>4. 개인정보의 국외 이전</h2>
+<p>앱은 광고, 결제 및 선택적 친구 랭킹 기능 제공을 위해 아래와 같이 국외 서비스에 정보가 처리될 수 있습니다.</p>
+<ul>
+  <li><strong>Google LLC (미국 등 글로벌 리전)</strong>: Google AdMob 광고 게재, Google Play 결제 처리</li>
+  <li><strong>Cloudflare, Inc. (미국 등 글로벌 엣지·D1)</strong>: 선택적 친구 랭킹 참여 시 익명 식별 해시·닉네임·XP·응원 데이터 처리 및 보관</li>
+</ul>
+
+<h2>5. 보유 기간 및 데이터 삭제 방법</h2>
+<ul>
+  <li><strong>기기 내 데이터</strong>: 앱 삭제 또는 앱 내 기록 초기화 시 즉시 파기됩니다.</li>
+  <li><strong>친구 랭킹 서버 데이터</strong>: 앱 내 <strong>[친구] → [친구 프로필 삭제]</strong> 버튼을 누르면 서버의 프로필, 친구 관계, 응원 기록이 즉시 영구 삭제됩니다.</li>
+  <li>앱을 이미 삭제했거나 웹으로 삭제를 요청하려면 아래 문의 이메일로 <strong>6자리 친구 코드</strong>를 알려 주시면 확인 후 지체 없이 삭제합니다.</li>
+</ul>
+
+<h2>6. 만 14세 미만 아동에 관한 사항</h2>
+<p>또또보카는 주로 청소년 및 성인 학습자(만 14세 이상)를 대상으로 제공되며, 만 14세 미만 아동의 개인정보를 법정대리인의 동의 없이 고의로 수집하지 않습니다.</p>
+
+<h2>7. 문의 및 개인정보 보호 책임</h2>
+<ul>
+  <li>운영: 또또컴퍼니</li>
+  <li>이메일: <a href="mailto:dukdo2@gmail.com">dukdo2@gmail.com</a></li>
+  <li>웹 문의: <a href="https://ddoddocompany.github.io/#contact">https://ddoddocompany.github.io/#contact</a></li>
+</ul>
+
+<h2>8. 방침의 변경</h2>
+<p>법령이나 서비스 변경으로 이 방침이 수정되면 시행 전 이 페이지에 공지합니다.</p>
+<p class="meta"><a href="terms.html">이용약관 보기</a> · <a href="../index.html">또또컴퍼니 정책 목록</a></p>
+</body>
+</html>
